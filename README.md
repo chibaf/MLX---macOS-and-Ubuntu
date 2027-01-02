@@ -10,3 +10,5 @@ https://github.com/ml-explore/mlx-examples
 This repo contains a variety of standalone examples using the MLX framework.  
 The MNIST example is a good starting point to learn how to use MLX. Some more useful examples are listed below. Check-out MLX LM for a more fully featured Python package for LLMs with MLX.
 
+ml-explore/mlx-lm: Run LLMs with MLX  
+https://github.com/ml-explore/mlx-lm
